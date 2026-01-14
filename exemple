@@ -1,0 +1,9 @@
+Exemple d'exécution du projet test_renommage :
+
+chmod +x test_renommage.sh
+./test_renommage.sh ./dossier_test
+
+Résultat attendu :
+- Les fichiers du dossier_test sont renommés automatiquement
+- Les nouveaux noms respectent la règle définie dans le script
+
